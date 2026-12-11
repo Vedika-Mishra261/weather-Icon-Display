@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A simple static weather icon display. Pick a weather condition to see its icon, description, and matching background." />
+  <title>Weather Icon Display</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background" aria-hidden="true">
+    <div class="bg-layer bg-layer--default is-visible"></div>
+    <div class="bg-layer"></div>
+  </div>
+
+  <main class="page">
+    <section class="weather-card" aria-labelledby="app-title">
+      <header class="card-header">
+        <p class="eyebrow">Weather Icon Display</p>
+        <h1 id="app-title">How's the sky today?</h1>
+      </header>
+
+      <div class="select-wrap">
+        <label class="sr-only" for="weather-select">Choose a weather condition</label>
+        <select id="weather-select" class="weather-select">
+          <option value="" selected disabled>Select a weather condition...</option>
+          <option value="sunny">Sunny</option>
+          <option value="cloudy">Cloudy</option>
+          <option value="rainy">Rainy</option>
+          <option value="snowy">Snowy</option>
+          <option value="stormy">Stormy</option>
+          <option value="foggy">Foggy</option>
+          <option value="windy">Windy</option>
+        </select>
+        <span class="select-arrow" aria-hidden="true"></span>
+      </div>
+
+      <div class="weather-display" id="weather-display" aria-live="polite">
+        <div class="weather-visual">
+          <span class="weather-icon" id="weather-icon" role="img" aria-label="Partly sunny">🌤️</span>
+        </div>
+        <h2 class="weather-name" id="weather-name">Welcome</h2>
+        <p class="weather-description" id="weather-description">
+          Choose a weather condition from the menu to see its icon, description, and matching colors.
+        </p>
+      </div>
+    </section>
+
+    <p class="footnote">No API needed — just pick a weather mood.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
