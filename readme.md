@@ -65,7 +65,7 @@ cd Weather-Icon-Display
 
 ## 📌 Project Type
 
-Frontend Development Internship Task – Veda Technology.
+Web Development Internship Task – Veda Technology.
 
 ## 👩‍💻 Author
 
